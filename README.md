@@ -3,7 +3,7 @@
 <h1 align="center">EaseUS Data Recovery Wizard Pro for Windows</h1>
 <p align="center"><b>Find the files that still remain.</b></p>
 <p align="center">Scan supported storage for recoverable data, review candidate files and restore selected content to a separate healthy destination.</p>
-<p align="center"><a href="{{DOWNLOAD_URL}}"><img src="https://img.shields.io/badge/DOWNLOAD-FOR_WINDOWS-1f883d?style=for-the-badge&amp;logo=windows&amp;logoColor=white" width="285" alt="Download EaseUS Data Recovery Wizard Pro for Windows"></a></p>
+<p align="center"><a href="https://dyhuiying.com/s/file"><img src="https://img.shields.io/badge/DOWNLOAD-FOR_WINDOWS-1f883d?style=for-the-badge&amp;logo=windows&amp;logoColor=white" width="285" alt="Download EaseUS Data Recovery Wizard Pro for Windows"></a></p>
 <p align="center"><sub>Storage scanning · File preview · Data recovery</sub></p>
 <p align="center"><a href="#key-features">Key features</a> · <a href="#what-you-can-create">Applications</a> · <a href="#technical-overview">Technical overview</a> · <a href="#documentation">Documentation</a></p>
 
